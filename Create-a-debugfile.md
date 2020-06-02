@@ -34,7 +34,7 @@ A debugfile contains valuable **non-sensitive** information, e. g.
 * Name and version of other plugins
 * Specific debug messages
 
-## KeePass crashes, what to do?
+# KeePass crashes, what to do?
 A debugfile can only be created properly, if you close KeePass manually.
 
 If KeePass crashes, you can create a debugfile only using a startup parameter.\
