@@ -1,6 +1,6 @@
 Starting with version 3.0, EarlyUpdatecheck will offer the ability to update other author's plugins as well.
 
-As this is currently work in progress, there is only a pre-release available which was very limited tested so far.
+As this is currently work in progress, there is only a [pre-release](https://github.com/Rookiestyle/EarlyUpdateCheck/releases/tag/v3.0) available which was very limited tested so far.
 
 
 # General
