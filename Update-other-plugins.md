@@ -29,7 +29,7 @@ To get started, you might want to use `ExternalPluginUpdates.xml` located in fol
 
 # How to add additional plugins
 Please enhance `ExternalPluginUpdates.xml` by adding an `UpdateInfoExtern` section.  
-All fields are mandatory and need to be in exactly this sequence:  
+Fields need to be in exactly this sequence:  
 * PluginName - Name of plugin as shown in KeePass' update check
 * PluginURL - Link to the plugin's homepage, doublicking the entry in the update check will open this page
 * PluginUpdateURL - Link to the plugin file itself / the zip file containing the plugin
