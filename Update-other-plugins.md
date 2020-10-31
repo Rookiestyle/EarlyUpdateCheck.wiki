@@ -2,6 +2,10 @@ Starting with version 3.0, EarlyUpdatecheck will offer the ability to update oth
 
 As this is currently work in progress, there is only a [pre-release](https://github.com/Rookiestyle/EarlyUpdateCheck/releases/tag/v3.0) available which was very limited tested so far.
 
+[General](#general)  
+[Prerequisites](#prerequisites)  
+[How to update other plugins](#howtoupdateotherplugins)  
+[How to add additional plugins](#how-to-add-additional-plugins)
 
 # General
 Updating a plugin requires knowledge about where to download the newest version and - if applicable - how to process the downloaded file.
