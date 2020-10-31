@@ -4,7 +4,7 @@ As this is currently work in progress, there is only a [pre-release](https://git
 
 [General](#general)  
 [Prerequisites](#prerequisites)  
-[How to update other plugins](#howtoupdateotherplugins)  
+[How to update other plugins](#how-to-update-other-plugins)  
 [How to add additional plugins](#how-to-add-additional-plugins)
 
 # General
