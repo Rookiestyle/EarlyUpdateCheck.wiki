@@ -39,3 +39,7 @@ All fields are mandatory and need to be in exactly this sequence:
   * If required, additional update procedures can be implemented.
 
 If you make EarlyUpdateCheck aware of additional plugins, I would appreciate if you create an issue / a pull request so that other users can benefit from that as well.
+
+If the `PluginUpdateURL` is not the same for all releases, following placeholders are suported: `{MAJOR}`, `{MINOR}`, `{BUILD}` and `{MINORREVISION}`.  
+A new plugin version of 1.2.3.4 and an PluginUpdateURL of `https://www.example.com/MyPlugin-{MAJOR}.{MINOR}.{BUILD}.plgx` would translate to `https://www.example.com/MyPlugin-1.2.3.plgx`  
+The target filename is expected to be MyPlugin.plgx.
