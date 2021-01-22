@@ -34,7 +34,7 @@ There is no special handling required beside making this file available to Early
 You can update otner author's pluins in exactly the same way as you can update my plugins.  
 For details please read the wiki page describing the [one click update](../one-click-plugin-update#usage-instructions)
 
-To get started, you might want to use `ExternalPluginUpdates.xml` located in folder `ExternalPluginUpdates` of this repository. Download it [here](https://raw.githubusercontent.com/Rookiestyle/EarlyUpdateCheck/UpdateOtherPlugins/ExternalPluginUpdates/ExternalPluginUpdates.xml)
+To get started, you might want to use `ExternalPluginUpdates.xml` located in folder `ExternalPluginUpdates` of this repository. Download it [here](https://raw.githubusercontent.com/Rookiestyle/EarlyUpdateCheck/master/ExternalPluginUpdates/ExternalPluginUpdates.xml)
 
 # How to add additional plugins
 Please enhance `ExternalPluginUpdates.xml` by adding an `UpdateInfoExtern` section.  
