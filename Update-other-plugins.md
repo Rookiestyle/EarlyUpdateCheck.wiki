@@ -1,9 +1,6 @@
-Starting with version 3.0, EarlyUpdatecheck will offer the ability to update other author's plugins as well.
+Starting with version 3.0, EarlyUpdatecheck offers the ability to update other author's plugins as well.
 
-As this is currently work in progress, there is only a [pre-release](https://github.com/Rookiestyle/EarlyUpdateCheck/releases/tag/v3.0) available which was very limited tested so far.
-
-[General](#general)  
-[Prerequisites](#prerequisites)  
+[General](#general)   
 [How to update other plugins](#how-to-update-other-plugins)  
 [How to add additional plugins](#how-to-add-additional-plugins)
 
@@ -14,12 +11,7 @@ In some cases, it is possible to download the plgx file right away.
 In other cases, it could be a dll file instead of a plgx or it could be a zip file that needs to be extracted, ...
 
 EarlyUpdateCheck has been designed in a way that can support various update procedures.  
-Example use case: [WebAutotype](https://sourceforge.net/projects/webautotype/) is downloaded as a zip file which contains the file *WebAutoType.plgx*.
-
-# Prerequisites
-As of now, *all* plugin files will be stored in KeePass' plugins folder.  
-KeePass itself can additionally load from the KeePass main folder or from subfolders inside the plugins folder.  
-This is not supported by EarlyUpdateCheck, plugins updated by it will always be stored in KeePass' plugins folder.  If you store them elsewhere, you'll end up with two files containing different versions.  
+Example use case: [WebAutotype](https://sourceforge.net/projects/webautotype/) is downloaded as a zip file which contains the file *WebAutoType.plgx*.  
 
 # How to update other plugins
 In order to update a plugin, EarlyUpdateCheck needs to know the following:
