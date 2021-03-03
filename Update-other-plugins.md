@@ -36,6 +36,9 @@ Please enhance `ExternalPluginUpdates.xml` by adding an `UpdateInfoExtern` secti
 * UpdateMode - This informs EarlyUpdateCheck how to process the downloaded file, currently supported modes are listed in the table below
 * AllowVersionStripping - see below
 
+If you make EarlyUpdateCheck aware of additional plugins, I would appreciate if you create an issue / a pull request so that other users can benefit from that as well.
+
+## UpdateMode overview
 | UpdateMode | Description |
 |-|-|
 | PlgxDirect | Downloaded file is already the required plgx file |
@@ -46,8 +49,8 @@ Please enhance `ExternalPluginUpdates.xml` by adding an `UpdateInfoExtern` secti
 
 If required, additional update procedures can be implemented
 
-If you make EarlyUpdateCheck aware of additional plugins, I would appreciate if you create an issue / a pull request so that other users can benefit from that as well.
 
+## AllowVersionStripping
 In case the `PluginUpdateURL` contains the plugin's version, following placeholders are suported: `{MAJOR}`, `{MINOR}`, `{BUILD}` and `{MINORREVISION}`.  
 A new plugin version of 1.2.3.4 and an PluginUpdateURL of `https://www.example.com/MyPlugin-{MAJOR}.{MINOR}.{BUILD}.plgx` will download `https://www.example.com/MyPlugin-1.2.3.plgx`  
 The target filename is expected to be MyPlugin.plgx.
