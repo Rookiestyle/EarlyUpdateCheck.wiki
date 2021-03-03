@@ -45,7 +45,7 @@ If you make EarlyUpdateCheck aware of additional plugins, I would appreciate if 
 | ZipExtractPlgx | Downloaded file is a zip file which contains the required plgx file |
 | DllDirect | Plugin is shipped as dll instead of plgx, downloaded file is already the required dll file |
 | ZipExtractDll | Plugin is shipped as dll instead of plgx, downloaded file is a zip file containing the required dll file |
-| ZipExtractAll | Downloaded file is a zip file and the complete eontent will be extracted.<br><br>Existing files will be overwritten.  <br>Files that no longer exist in the target folder will not be removed. |
+| ZipExtractAll | Downloaded file is a zip file and the complete content will be extracted.<br><br>Existing files will be overwritten.  <br>Files that no longer exist in the target folder will not be removed. |
 
 If required, additional update procedures can be implemented
 
