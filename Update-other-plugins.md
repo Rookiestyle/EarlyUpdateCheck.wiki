@@ -33,13 +33,18 @@ Please enhance `ExternalPluginUpdates.xml` by adding an `UpdateInfoExtern` secti
 * PluginName - Name of plugin as shown in KeePass' update check
 * PluginURL - Link to the plugin's homepage, doublicking the entry in the update check will open this page
 * PluginUpdateURL - Link to the plugin file itself / the zip file containing the plugin
-* UpdateMode - This informs EarlyUpdateCheck how to process the downloaded file, currently supported:
-  * PlgxDirect - Downloaded file is already the required plgx file
-  * ZipExtractPlgx - Downloaded file is a zip file which contains the required plgx file
-  * DllDirect - Plugin is shipped as dll instead of plgx, downloaded file is already the required dll fill
-  * ZipExtractDll - Plugin is shipped as dll instead of plgx, downloaded file is a zip file containing the required dll file
-  * If required, additional update procedures can be implemented
+* UpdateMode - This informs EarlyUpdateCheck how to process the downloaded file, currently supported modes are listed in the table below
 * AllowVersionStripping - see below
+
+| UpdateMode | Description |
+|-|-|
+| PlgxDirect | Downloaded file is already the required plgx file |
+| ZipExtractPlgx | Downloaded file is a zip file which contains the required plgx file |
+| DllDirect | Plugin is shipped as dll instead of plgx, downloaded file is already the required dll file |
+| ZipExtractDll | Plugin is shipped as dll instead of plgx, downloaded file is a zip file containing the required dll file |
+| ZipExtractAll | Downloaded file is a zip file and the complete eontent will be extracted.<br><br>Existing files will be overwritten.  <br>Files that no longer exist in the target folder will not be removed. |
+
+If required, additional update procedures can be implemented
 
 If you make EarlyUpdateCheck aware of additional plugins, I would appreciate if you create an issue / a pull request so that other users can benefit from that as well.
 
