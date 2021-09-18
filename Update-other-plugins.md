@@ -23,7 +23,7 @@ All required information is read from a file named `ExternalPluginUpdates.xml` w
 Please have a look at the [KeePass plugin security section](https://keepass.info/help/v2/plugins.html) section to learn why this location is used.
 
 There is no special handling required beside making this file available to EarlyUpdateCheck.
-You can update otner author's pluins in exactly the same way as you can update my plugins.  
+You can update other author's pluins in exactly the same way as you can update my plugins.  
 For details please read the wiki page describing the [one click update](../one-click-plugin-update#usage-instructions)
 
 To get started, you might want to use `ExternalPluginUpdates.xml` located in folder `ExternalPluginUpdates` of this repository. Download it [here](https://raw.githubusercontent.com/Rookiestyle/EarlyUpdateCheck/master/ExternalPluginUpdates/ExternalPluginUpdates.xml)
