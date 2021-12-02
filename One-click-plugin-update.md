@@ -29,5 +29,5 @@ A message is shown during the update process to inform you about this. If you co
 ## Updating dll plugin files
 If a plugin is shipped as plgx, KeePass internally compiles this files into a dll file and uses this compiled file instead of the initial plgx file.
 
-If a plugin is shipped as dll, KeePass loads this very file into memory. As the dll file itself is in active usage while KeePass runs and it cannot be replaced.  
-EarlyUpdateCheck will offer to open the temporary folder containing the new Version. You have to move the downloaded files to the target location manually after KeePass is closed.
+If a plugin is shipped as dll, KeePass loads this very file into memory. As the dll file itself is in active usage while KeePass runs and it cannot be replaced easily.  
+If EarlyUpdateCheck does not succeed in replacing the old dll file, it will offer to open the temporary folder containing the new Version. You have to move the downloaded files to the target location manually after KeePass is closed.
