@@ -9,6 +9,11 @@ Please always attach a debugfile to a bug report.
 There are two options for creating a debugfile.
 ## GUI: Plugin options
 You can activate debug mode using `Tools` -> `Options...` -> `Plugin Options` -> `Overview`
+
+# How to upload the debugfile?
+The debugfile is a XML file and these files cannot be attached to GitHub directly.  
+Please put the file to a zip archive or simply rename it from *whatever filename.**xml*** to *whatever filename.**txt***
+
 ## Startup parameter
 You can also activate debugmode using a parameter during start of KeePass.\
 This is especially useful if you observe issues **before** you can activate debugmode in the GUI.
