@@ -51,9 +51,9 @@ If required, additional update procedures can be implemented
 
 
 ## AllowVersionStripping
-In case the `PluginUpdateURL` contains the plugin's version, following placeholders are suported: `{MAJOR}`, `{MINOR}`, `{BUILD}` and `{MINORREVISION}`.  
+In case the `PluginUpdateURL` contains the plugin's version, following placeholders are suported: `{MAJOR}`, `{MINOR}`, `{BUILD}` and `{REVISION}`.  
 A new plugin version of 1.2.3.4 and an PluginUpdateURL of `https://www.example.com/MyPlugin-{MAJOR}.{MINOR}.{BUILD}.plgx` will download `https://www.example.com/MyPlugin-1.2.3.plgx`  
 The target filename is expected to be MyPlugin.plgx.
 
-A new plugin version of 1.0.2.0 and an PluginUpdateURL of `https://www.example.com/MyPlugin-{MAJOR}{.MINOR}{.BUILD}{REVISION}.plgx` will download `https://www.example.com/MyPlugin-1.0.2.plgx` if *AllowVersionStripping* is true and `https://www.example.com/MyPlugin-1.0.2.0.plgx` otherwise.  
+A new plugin version of 1.0.2.0 and an PluginUpdateURL of `https://www.example.com/MyPlugin-{MAJOR}{.MINOR}{.BUILD}{.REVISION}.plgx` will download `https://www.example.com/MyPlugin-1.0.2.plgx` if *AllowVersionStripping* is true and `https://www.example.com/MyPlugin-1.0.2.0.plgx` otherwise.  
 The target filename is expected to be MyPlugin.plgx.
